@@ -24,7 +24,7 @@ Plots, Charts, Graphs, line chart, pie chart, histomgra, bar chart, matplotlib, 
 
 ### Ebooks
 [numpy_ebook](numpy_ebook.pdf).
-[pandas_ebook](ebook2_pandas.pdf).
+[ebook2_pandas](ebook2_pandas.pdf).
 
 ### Machine Learning
 Regression, classification and ML projects.
